@@ -97,10 +97,10 @@
     },
     {
       "name": "provenry",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "license": "MIT",
-      "resolved": "https://registry.npmjs.org/provenry/-/provenry-0.3.0.tgz",
-      "integrity": "sha512-GAEvkIlMo3bOv6g/rhPCT5qlOPoyRC93oeKc1sQOTg5Gi4F01sWlls1z5d8AeIZe70iwgkdSntwDWYhocSNgpA==",
+      "resolved": "https://registry.npmjs.org/provenry/-/provenry-0.4.0.tgz",
+      "integrity": "sha512-18oi8lUFL8tgrpjBnSm1+PS4IYyG/CcGK+TUhUG9mgd2kZ7ZkJiGwGjA5eZBxlWsZuacCRZp4w223Y+uiw82DA==",
       "lock_path": "node_modules/provenry",
       "license_files": [
         {
