@@ -199,25 +199,25 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/provenry@0.4.0",
+      "bom-ref": "pkg:npm/provenry@0.5.0",
       "name": "provenry",
       "licenses": [
         {
           "expression": "MIT"
         }
       ],
-      "version": "0.4.0",
-      "purl": "pkg:npm/provenry@0.4.0",
+      "version": "0.5.0",
+      "purl": "pkg:npm/provenry@0.5.0",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "d7ca22f255052fcb60ae98c19d29b5f8f4b8218c86fc27062be4d48541bd9a0776919ed9909886c068c0e5e641c655ac66e69c091669e30db6dd8fae8b0f360c"
+          "content": "1b5b713846736a3719d789ab418a9959f33b3c688c9f9b61d931ed73933307c67b69dc6c81d974554e4de7721324ad364e1cd43bf709dbdc0b6dedfbc0ba429c"
         }
       ],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/provenry/-/provenry-0.4.0.tgz"
+          "url": "https://registry.npmjs.org/provenry/-/provenry-0.5.0.tgz"
         }
       ]
     },
@@ -274,7 +274,7 @@
     {
       "ref": "urn:sourcey:code-distribution:catalog-verifier",
       "dependsOn": [
-        "pkg:npm/provenry@0.4.0",
+        "pkg:npm/provenry@0.5.0",
         "pkg:npm/yaml@2.9.1",
         "pkg:npm/zod@4.6.7"
       ]
@@ -312,7 +312,7 @@
       ]
     },
     {
-      "ref": "pkg:npm/provenry@0.4.0",
+      "ref": "pkg:npm/provenry@0.5.0",
       "dependsOn": [
         "pkg:npm/%40sigstore/bundle@4.0.0",
         "pkg:npm/%40sigstore/core@3.2.1",

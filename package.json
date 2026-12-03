@@ -1,6 +1,6 @@
 {
   "name": "@sourcey/catalog-verifier",
-  "version": "1.2.15",
+  "version": "1.2.16",
   "description": "Validate Sourcey data contributions before admission.",
   "keywords": [
     "sourcey",
@@ -53,7 +53,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "provenry": "0.4.0",
+    "provenry": "0.5.0",
     "yaml": "2.9.1",
     "zod": "4.6.7"
   },
