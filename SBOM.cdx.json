@@ -24,7 +24,7 @@
         {
           "type": "application",
           "name": "npm",
-          "version": "12.2.0"
+          "version": "12.2.3"
         },
         {
           "type": "application",
@@ -40,7 +40,7 @@
       },
       {
         "name": "sourcey:toolchain-sha256",
-        "value": "sha256:d76460572878b84bf4b0995c5db1d0aab911ebe94f67368be602a62624b43b28"
+        "value": "sha256:1591a15519d7c78d7e6442d64fe51df09954f26cc9a0f5cd8eecf844fcf544d5"
       },
       {
         "name": "sourcey:license-policy-sha256",
