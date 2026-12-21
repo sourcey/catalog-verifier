@@ -1,6 +1,6 @@
 {
   "name": "@sourcey/catalog-verifier",
-  "version": "1.2.16",
+  "version": "1.2.17",
   "description": "Validate Sourcey data contributions before admission.",
   "keywords": [
     "sourcey",
